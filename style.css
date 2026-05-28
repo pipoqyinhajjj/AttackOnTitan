@@ -1,0 +1,36 @@
+body {
+    background-color: black;
+    background: image-set();
+
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+text-align: center;
+
+pointer-events: auto !important;
+background-size: 100% !important;
+opacity: 0.90 !important;
+background-position: 0 0 !important;
+background-image: url(https://wallpaperaccess.com/full/4461850.jpg); content: ''; position:
+absolute; z-index: 999; width: 100%; background-repeat: no-repeat;  
+
+
+}
+
+a {color: darkgoldenrod;
+
+}
+li {
+color: gold;
+}
+img {
+width: 500px;
+}
+ul{
+color: gold;
+}
+p {
+color: darkgoldenrod;
+}
+h2 {
+    color: khaki;
+}
